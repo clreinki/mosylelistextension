@@ -25,8 +25,8 @@ Clicking the extension's toolbar icon parses the currently visible list and
 copies rows like:
 
 ```
-ADILYNN DANFORTH,08,RJH
-ASHER MILLER,01,GES
+JOHN SMITH,08,RJH
+JANE MILLER,01,GES
 ```
 
 to the clipboard (no header row). The toolbar badge briefly shows the
