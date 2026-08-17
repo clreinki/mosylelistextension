@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Mosyle List to CSV",
+  "version": "1.0.0",
+  "description": "Parses a Mosyle app-users list on the current page into CSV and copies it to the clipboard.",
+  "permissions": ["activeTab", "scripting", "clipboardWrite"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Copy Mosyle list as CSV"
+  }
+}
